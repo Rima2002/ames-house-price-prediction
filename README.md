@@ -37,7 +37,7 @@ analysis, feature engineering, regression model comparisons,
 hyperparameter optimization, SHAP analysis and the Gradio
 implementation.
 
-[Read the full project report (PDF)](docs/Ames_Housing_Project_Report_EN.pdf)
+[Read the full project report (PDF)](Ames_Housing_Project_Report_EN.pdf)
 
 ### 🎯 Objectives
 
