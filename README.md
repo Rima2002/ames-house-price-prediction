@@ -30,6 +30,15 @@ This project uses the **Ames Housing dataset** to explore different machine lear
 
 The study covers the complete experimental workflow, from exploratory data analysis and preprocessing to model comparison, hyperparameter tuning, interpretability, and an interactive prediction interface.
 
+## Project Report
+
+The complete English project report includes exploratory data
+analysis, feature engineering, regression model comparisons,
+hyperparameter optimization, SHAP analysis and the Gradio
+implementation.
+
+[Read the full project report (PDF)](docs/Ames_Housing_Project_Report_EN.pdf)
+
 ### 🎯 Objectives
 
 - Explore relationships between housing characteristics and sale prices
