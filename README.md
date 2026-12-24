@@ -48,6 +48,21 @@ implementation.
 - Explore feature contributions using SHAP
 - Build a simple interactive demonstration with Gradio
 
+## Methodological Limitations and Future Work
+
+The original implementation serves as an experimental baseline.
+A subsequent methodological review identified potential data
+leakage during preprocessing and limitations in test-set-based
+model selection.
+
+Future work will compare the original workflow against a
+leakage-safe implementation using scikit-learn pipelines,
+training-fold-specific preprocessing and cross-validation-based
+model selection.
+
+The reported results reflect the original experimental workflow
+and should be interpreted in light of these limitations.
+
 ---
 
 ## 🧭 Machine Learning Workflow
